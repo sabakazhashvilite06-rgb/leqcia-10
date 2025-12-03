@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.head{
+    font-size: 17px;
+    font-weight: 400;
+    color: #636060;
+    margin-left: 50px;
+    margin-bottom: 33px;
+    margin-top: 33px;
+    
+}
+#txt4{
+    margin-right: 78px;
+}
+.header{
+    display: flex;
+    justify-content: flex-end;
+    height: 90px;
+}
+.img-1 >img{
+    width: 1440px;
+    height: 606px;
+    position: relative;
+}
+.img-1>h2{
+    position: absolute;
+    top: 238px;
+    left: 407px;
+    color: white;
+    font-size: 79px;
+    font-weight: 700;
+}
+.img-1>h3{
+    position: absolute;
+    top: 360px;
+    left: 553px;
+    color: white;
+    font-size: 19px;
+    font-weight: 400;
+}
+.div1{
+    width: 235px;
+    height: 195px;
+    margin-top: 84px;
+    margin-left: 100px;
+    position: absolute;
+}
+.div1>h4{
+    font-size: 17px;
+    font-weight: 400;
+    color: #636060;
+}
+.div1>h5{
+    font-size: 28px;
+    font-weight: 400;
+    color: #010101;
+    margin-top: 9px;
+}
+.div1>p{
+    font-size: 20px;
+    font-weight: 400;
+    color: #636060;
+    margin-top: 37px;
+}
+.places>img{
+    width: 286px;
+    height: 195px;
+}
+.places>h6{
+    font-size: 19px;
+    font-weight: 400;
+    color: #343232;
+    margin-top: 23px;
+}
+.places>p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #636060;
+    margin-top: 9px;
+    width: 286px;
+    height: 63px;
+    
+}
+.places{
+    margin-left: 33px;
+    margin-bottom: 56px;
+  
+}
+.divs{
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    width: 1000px;
+    height: 600px;
+    position: absolute;
+    left: 416px;
+    top: 774px;
+    right: 98px;
+
+}
+@media only screen and (max-width: 700px){
+    .img-1>img{
+        width: 100%;
+        height: auto;
+    }
+    .img-1>h2{
+        position: absolute;
+        text-align: center;
+        font-size: 40px;
+        margin: 20px auto;
+        left: 200px;
+
+    }
+    .img-1>h3{
+        position: absolute;
+        text-align: start;
+        font-size: 15px;
+        margin-top: 30px;
+        left: 220px;
+
+    }
+    .divs{
+        position: static;
+        width: 100%;
+        height: auto;
+        left: 0;
+        top: 0;
+        right: 0;
+        justify-content: center;
+    }
+    .div1{
+        position: static;
+        margin: 40px auto;
+    }
+   
+}
+#burger{
+    display: none;
+    width: 30px;
+    height: 30px;
+    margin-right: 50px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+@media only screen and (max-width: 700px){
+    .header{
+        justify-content: space-between;
+    }
+    #burger{
+        display: block;
+        color: #010101;
+    }
+    .head{
+      display: none;
+    }
+}
